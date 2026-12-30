@@ -1,0 +1,20 @@
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Training outputs & extracted dataset (keep Hw4_GAN_western_blot.zip tracked)
+western_blot_gan/data/
+western_blot_gan/outputs/
+*.pth
+*.pt
+*.ckpt
+hw4_source_code_py_only.zip
+hw4_western_blot_gan_py_only.zip
